@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "formik": "^2.4.6",
+    "react-scripts": "^5.0.1"
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3"
+  }
+}

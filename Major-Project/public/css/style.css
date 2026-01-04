@@ -1,0 +1,97 @@
+body{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.container{
+    flex: 1;
+}
+
+.navbar{
+    height : 5rem;
+    background-color: white;
+}
+
+.nav-link{
+    text-decoration: none;
+    color:black !important ;
+}
+
+.f-info-links , .f-info-socials , .f-info-brand {
+    width:100%;
+    font-size: 1.2rem;
+    vertical-align: middle;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.f-info-socials i{
+    font-size: 1.2rem;
+    margin-right: 1rem;
+}
+
+.f-info-links a:hover{
+    text-decoration: underline;
+}
+
+.f-info{
+    text-align: center;
+    height:8rem;
+    background-color: grey;
+    display: flex;
+    align-items: center ;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/*cards */
+
+.card{
+    border: none !important;
+    margin-bottom: 2rem;
+
+}
+
+.card-image-top{
+    border-radius: 1rem;
+    width: 100% !important;
+    object-fit: cover !important;
+
+}
+
+.card-body{
+    padding: 0 !important;
+
+}
+.card-text{
+    font-weight: 400;
+}
+.listing-link{
+    text-decoration: none;
+}
+
+/*card effect*/
+.card-img-overlay:hover{
+    opacity:0.2;
+    background-color: white;
+}
+
+.add-btn{
+    background-color: red;
+}
+
+/*Show Page*/
+.show-img{
+    height: 30vh;
+}
+
+.btns {
+    display:flex;
+}
+
+.show-card {
+    padding-left: 0;
+    padding-right: 0;
+}
